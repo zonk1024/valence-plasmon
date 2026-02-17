@@ -1,0 +1,32 @@
+# Models
+*.gguf
+*.bin
+*.safetensors
+base-model/
+plasmon-merged/
+plasmon-lora/
+
+# Training
+checkpoints/
+runs/
+wandb/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Data
+data/raw/
+data/processed/
+*.jsonl.bak
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
