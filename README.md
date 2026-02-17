@@ -28,8 +28,9 @@ Plasmon is the same thing for knowledge: external language stimulus → internal
 
 ## Hardware target
 
-- Training: AMD 9070 XT (LoRA fine-tuning)
-- Inference: CPU or any GPU (1-3B model is lightweight)
+- Training: AMD Gigabyte 9070 OC 16GB (QLoRA fine-tuning)
+- Inference: CPU or any GPU (1.5-3B model is lightweight)
+- Model ladder: Qwen2.5 1.5B → 3B → Qwen3 4B (same data, compare quality)
 
 ## Status
 

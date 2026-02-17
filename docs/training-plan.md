@@ -2,9 +2,21 @@
 
 ## Hardware
 
-- **Training**: AMD 9070 XT (16GB VRAM) on Chris's Windows box
-- **Inference**: Mac mini (CPU) or any available GPU
-- **Framework**: PyTorch + HuggingFace Transformers + PEFT (LoRA)
+- **Training**: AMD Gigabyte 9070 OC (16GB VRAM, RDNA 4, ROCm) on Chris's Windows box
+- **Inference**: Mac mini M-series (CPU) or any available GPU
+- **Framework**: PyTorch + HuggingFace Transformers + PEFT (LoRA/QLoRA)
+
+## Model Ladder
+
+Train the same data on progressively larger models and compare:
+
+| Step | Model | Params | VRAM (QLoRA) | Purpose |
+|------|-------|--------|-------------|---------|
+| 1 | Qwen2.5 1.5B | 1.5B | ~5-6GB | Prove pipeline, fast iteration |
+| 2 | Qwen2.5 3B | 3B | ~8-10GB | Compare quality, find the sweet spot |
+| 3 | Qwen3 4B | 4B | ~10-12GB | Stretch — if query planning needs more reasoning |
+
+Start small, ship fast, scale if needed. The 1.5B might be all we need for decompose/compose — query planning is the task most likely to benefit from scale.
 
 ## Phase 0: Seed Training Data
 
